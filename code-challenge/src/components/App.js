@@ -4,6 +4,7 @@ import Header from "./Header";
 import RandomButton from "./RandomButton";
 import PlaneteersContainer from "./PlaneteersContainer";
 import SearchBar from "./SearchBar";
+import planeteersData from "../data/planeteers";
 
 function App() {
   const [planeteers, setPlaneteers] = useState([]);
@@ -11,9 +12,8 @@ function App() {
   const [sortByAge, setSortByAge] = useState(false);
 
   useEffect(() => {
-    fetch("http://localhost:8003/planeteers")
-      .then((response) => response.json())
-      .then((data) => setPlaneteers(data));
+    // Load data from local file instead of API
+    setPlaneteers(planeteersData);
   }, []);
 
   const addPlaneteer = (newPlaneteer) => {
