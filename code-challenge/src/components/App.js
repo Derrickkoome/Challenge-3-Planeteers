@@ -17,17 +17,8 @@ function App() {
   }, []);
 
   const addPlaneteer = (newPlaneteer) => {
-    fetch("http://localhost:8003/planeteers", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify(newPlaneteer),
-    })
-      .then((response) => response.json())
-      .then((addedPlaneteer) => {
-        setPlaneteers([...planeteers, addedPlaneteer]);
-      });
+    // Add directly to state instead of making API call
+    setPlaneteers([...planeteers, newPlaneteer]);
   };
 
   return (
