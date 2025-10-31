@@ -86,7 +86,7 @@ const planeteersData = [
     "born": 2006,
     "bio": "Sloths were the main motivator for Haven Coleman's dive into environmental activism. At just 13, she is already a co-founder and co-executive director of the US Youth Climate Strike. Despite the backlash she has received from classmates, politicians, and even strangers, Haven remains determined to continue her activism and bring about meaningful change. It was a fifth grade lesson about deforestation was the catalyst for her commitment to ending climate change. Having participated in climate work since she was 10, Coleman's transition to founding her own climate-focused organization was only natural.",
     "quote": "I  was so mad that we were making the world so sick and hurting so many people, killing so many people. I knew that it was not about saving the sloths, it was about saving all the organisms that live on it.",
-    "pictureUrl": "https://160g7a3snajg2i1r662yjd5r-wpengine.netdna-ssl.com/wp-content/uploads/2019/12/haven.gif",
+    "pictureUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Haven_Coleman_%28cropped%29.jpg/250px-Haven_Coleman_%28cropped%29.jpg",
     "twitter": "@havenruthie",
     "id": 9
   },
@@ -106,7 +106,7 @@ const planeteersData = [
     "born": 2003,
     "bio": "It could be argued that without Greta Thunberg, there would be no youth climate strike movement. The 16-year-old Swedish climate activist has been striking outside of the parliament building in Stockholm since last August, and is the founder of the Fridays for Future youth climate strike movement. Her impassioned speeches have left politicians speechless and millions of young people inspired around the world. 'Our house is falling apart and our leaders need to start acting accordingly because at the moment they are not,' Greta demanded of Members of the European Parliament and EU officials in Strasbourg in April.",
     "quote": "Yes, we are failing, but there is still time to turn everything around — we can still fix this. I want you to act as if the house was on fire. Because it is.",
-    "pictureUrl": "https://160g7a3snajg2i1r662yjd5r-wpengine.netdna-ssl.com/wp-content/uploads/2019/12/greta.jpg",
+    "pictureUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Greta_Thunberg_Stockholm_2024_%283x4_cropped%29.jpg/250px-Greta_Thunberg_Stockholm_2024_%283x4_cropped%29.jpg",
     "twitter": "@GretaThunberg",
     "id": 11
   }
